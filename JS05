@@ -11,22 +11,20 @@
    <script>
     let saida = document.getElementById("saida")
     let calc;
-    let num1 = parseInt(prompt("Digite o primeiro numero :"));//7.8
-    let num2 = parseInt(prompt("Digite o segundo numero :"));//3.9
+    let num1 = parseInt(prompt("Digite o primeiro numero :"));//5
+    let num2 = parseInt(prompt("Digite o segundo numero :"));//2
     calc=num1+num2;
     
-    saida.innerHTML="<br> Num1 =" +num1;
-    saida.innerHTML+="<br> Num2 =" +num2;
-    saida.innerHTML+="<br> Resultado =" +calc;
+    saida.innerHTML="<br>Num1: "+num1;
+    saida.innerHTML+="<br>Num2: "+num2;
+    saida.innerHTML+="<br>Calc: "+calc;
 
-    saida.innerHTML+="<br> Soma= "+(num1+num2);
-    saida.innerHTML+="<br> Multiplicação= " +(num1*num2);
-    saida.innerHTML+="<br> Divisão= " +(num1/num2);
-    saida.innerHTML+="<br> Subtração= " +(num1-num2);
-    saida.innerHTML+="<br> Resto= " +(num1%num2);
-    saida.innerHTML+="<br> Exponenciação= " +(num1**num2);
-
-
+    saida.innerHTML+="<br>Soma: "+(num1+num2);
+    saida.innerHTML+="<br>Subtração: "+(num1-num2);
+    saida.innerHTML+="<br>Multiplicação: "+(num1*num2);
+    saida.innerHTML+="<br>Divisão: "+(num1/num2);
+    saida.innerHTML+="<br>Resto: "+(num1%num2);
+    saida.innerHTML+="<br>Expo: "+(num1**num2);
    </script>
 </body>
 </html>
